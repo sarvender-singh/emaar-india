@@ -114,7 +114,7 @@ export default function LaunchStack({ data }) {
               {/* Starting price */}
               <div className="mt-5 sm:mt-6">
                 <p className="m-0 font-nav text-[10px] font-semibold uppercase tracking-[0.23em] text-white/85">
-                  From
+                  Starting From
                 </p>
                 <p className="mb-0 mt-1.5 text-[18px] font-normal leading-tight text-white">
                   ₹ {project.priceFrom ?? "XXXX"}

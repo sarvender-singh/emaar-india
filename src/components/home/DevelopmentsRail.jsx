@@ -207,7 +207,7 @@ export default function DevelopmentsRail({ data }) {
                 </p>
 
                 <p className="mb-0 mt-1 font-sans text-[14px] font-normal leading-[1.5] text-[#b9b3aa]">
-  From ₹ {project.priceFrom ?? "XXXX"}
+  Starting From ₹ {project.priceFrom ?? "XXXX"}
 </p>
 
                 {/* Optional details can wrap while the card buttons stay aligned */}

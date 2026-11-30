@@ -1,3 +1,4 @@
+
 export const header = {
   logo: {
     src: "/images/emaar-india-logo-en.svg",
@@ -96,23 +97,28 @@ export const header = {
     },
 
     {
-      label: "Emaar Residential",
+      label: "Residential",
       mega: {
-        eyebrow: "Emaar Residential",
+        eyebrow: "Residential",
         meta: "Residential projects",
         columns: [
           {
-            title: "Ongoing",
+            title: "New Launches",
             links: [
+              {
+                label: "Serenity Hills",
+                sub: "Gurugram",
+                href: "/properties/emaar-serenity-hills/",
+              },
               {
                 label: "Elara",
                 sub: "Lucknow",
                 href: "/properties/elara/",
               },
               {
-                label: "Serenity Hills",
-                sub: "Gurugram",
-                href: "/properties/emaar-serenity-hills/",
+                label: "Urban Accent",
+                sub: "Residential",
+                href: "/urban-accent",
               },
               {
                 label: "Elite Oasis",
@@ -120,19 +126,34 @@ export const header = {
                 href: "/elite-oasis",
               },
               {
-                label: "View all ongoing projects",
-                sub: "Residential",
-                href: "/properties/residential/ongoing",
+                label: "All Latest Launches",
+                sub: "View all",
+                href: "/latest-launches",
               },
             ],
           },
           {
-            title: "Completed",
+            title: "Under Construction",
             links: [
               {
-                label: "View all completed projects",
-                sub: "Delivered homes and plots",
-                href: "/properties/residential/completed",
+                label: "Casa Venero",
+                sub: "Alibag",
+                href: "/casa-venero",
+              },
+              {
+                label: "Amaris",
+                sub: "Residential",
+                href: "/amaris",
+              },
+              {
+                label: "88",
+                sub: "Residential",
+                href: "/88",
+              },
+              {
+                label: "Urban Oasis",
+                sub: "Residential",
+                href: "/urban-oasis",
               },
             ],
           },
@@ -150,33 +171,28 @@ export const header = {
     },
 
     {
-      label: "Emaar Business",
+      label: "Commercial",
       mega: {
-        eyebrow: "Emaar Business",
+        eyebrow: "Commercial",
         meta: "Commercial projects",
         columns: [
           {
-            title: "Ongoing",
+            title: "Commercial Projects",
             links: [
               {
-                label: "India Business Centre",
+                label: "Emaar Business Square",
+                sub: "Commercial",
+                href: "/emaar-business-square",
+              },
+              {
+                label: "Emaar India Business Centre",
                 sub: "Gurugram",
                 href: "/properties/india-business-centre/",
               },
               {
-                label: "View all ongoing projects",
-                sub: "Commercial",
-                href: "/properties/commercial/ongoing",
-              },
-            ],
-          },
-          {
-            title: "Completed",
-            links: [
-              {
-                label: "View all completed projects",
-                sub: "Delivered business and retail spaces",
-                href: "/properties/commercial/completed",
+                label: "All Latest Commercial",
+                sub: "View all",
+                href: "/latest-launches?type=commercial",
               },
             ],
           },
@@ -206,7 +222,12 @@ export const header = {
   },
 
   dock: [
-    { key: "home", label: "Home", type: "link", href: "/" },
+    {
+      key: "home",
+      label: "Home",
+      type: "link",
+      href: "/",
+    },
     {
       key: "launches",
       label: "Launches",
@@ -219,8 +240,16 @@ export const header = {
       type: "link",
       href: "/master-developments",
     },
-    { key: "enquire", label: "Enquire", type: "enquire" },
-    { key: "more", label: "More", type: "more" },
+    {
+      key: "enquire",
+      label: "Enquire",
+      type: "enquire",
+    },
+    {
+      key: "more",
+      label: "More",
+      type: "more",
+    },
   ],
 
   dockSearch: {
@@ -230,8 +259,14 @@ export const header = {
   },
 
   mobileMenu: [
-    { label: "Home", href: "/" },
-    { label: "New Launches", href: "/latest-launches" },
+    {
+      label: "Home",
+      href: "/",
+    },
+    {
+      label: "New Launches",
+      href: "/latest-launches",
+    },
     {
       label: "Emaar Residential · Ongoing",
       href: "/properties/residential/ongoing",
@@ -248,7 +283,13 @@ export const header = {
       label: "Emaar Business · Completed",
       href: "/properties/commercial/completed",
     },
-    { label: "Sustainability", href: "/sustainability" },
-    { label: "About Emaar", href: "/about-emaar" },
+    {
+      label: "Sustainability",
+      href: "/sustainability",
+    },
+    {
+      label: "About Emaar",
+      href: "/about-emaar",
+    },
   ],
 };

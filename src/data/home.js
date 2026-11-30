@@ -122,10 +122,11 @@ export const home = {
       },
     ],
   },
-   developments: {
+    developments: {
+    id: "developments",
     kicker: "Newly Launched",
     title: "Explore All Launches",
-    lede: "Explore our latest launches across India, their locations and starting prices.",
+    lede: "Discover four new residential launches in Gurugram and Lucknow. Explore each project or register your interest.",
     allLabel: "View all launches",
     allHref: "/latest-launches",
     exploreLabel: "Explore",
@@ -151,31 +152,13 @@ export const home = {
         href: "/properties/elara",
       },
       {
-        slug: "emaar-business-square",
-        name: "Emaar Business Square",
+        slug: "urban-ascent",
+        name: "Urban Ascent",
         city: "Gurugram",
-        type: "Commercial",
+        type: "Residential / 3&4 BHK",
         priceFrom: "XXXX",
-        image: "/images/developments/Business-square.webp",
-        href: "/properties/emaar-business-square",
-      },
-      {
-        slug: "india-business-centre",
-        name: "India Business Centre",
-        city: "Gurugram",
-        type: "Commercial",
-        priceFrom: "XXXX",
-        image: "/images/developments/Business-centre.webp",
-        href: "/properties/india-business-centre",
-      },
-      {
-        slug: "casa-venero",
-        name: "Casa Venero",
-        city: "Alibag",
-        type: "Residential / Villas",
-        priceFrom: "XXXX",
-        image: "/images/developments/Casa-Venero.webp",
-        href: "/properties/casa-venero",
+        image: "/images/developments/Urban-Ascent.webp",
+        href: "/properties/urban-ascent",
       },
       {
         slug: "elite-oasis",
@@ -188,66 +171,58 @@ export const home = {
       },
     ],
   },
+
   underDevelopment: {
-  kicker: "Projects under development",
-  title: "A Vision Taking Shape",
-  lede: "Explore Emaar’s developments in the making, shaped by thoughtful design, purposeful planning and the promise of what lies ahead.",
-  allLabel: "View all developments",
-  allHref: "/projects/residential/ongoing",
-  exploreLabel: "Explore",
-  items: [
-  {
-    slug: "the-88",
-    name: "The 88",
-    city: "Gurugram",
-    type: "Residential / 2&3 BHK",
-    image: "/images/developments/The-88.webp",
-    href: "/properties/the-88"
+    id: "under-construction",
+    kicker: "Under Construction",
+    title: "A World Built Around Life",
+    lede: "Explore four residential projects taking shape in Alibag and Gurugram, from the villas at Casa Venero to the homes at Urban Oasis.",
+    allLabel: "View all developments",
+    allHref: "/projects/residential/ongoing",
+    exploreLabel: "Explore",
+    registerLabel: "Register",
+
+    items: [
+      {
+        slug: "casa-venero",
+        name: "Casa Venero",
+        city: "Alibag",
+        type: "Residential / Villas",
+        priceFrom: "XXXX",
+        image: "/images/developments/Casa-Venero.webp",
+        href: "/properties/casa-venero",
+      },
+      {
+        slug: "amaris",
+        name: "Amaris",
+        city: "Gurugram",
+        type: "Residential / 2,3&4 BHK",
+        priceFrom: "XXXX",
+        image: "/images/developments/Amaris.webp",
+        href: "/properties/amaris",
+      },
+      {
+        slug: "the-88",
+        name: "The 88",
+        city: "Gurugram",
+        type: "Residential / 2&3 BHK",
+        priceFrom: "XXXX",
+        image: "/images/developments/The-88.webp",
+        href: "/properties/the-88",
+      },
+      {
+        slug: "urban-oasis",
+        name: "Urban Oasis",
+        city: "Gurugram",
+        type: "Residential / 3&4 BHK",
+        priceFrom: "XXXX",
+        image: "/images/developments/urban-oasis.webp",
+        href: "/properties/urban-oasis",
+      },
+    ],
   },
-  {
-    slug: "urban-ascent",
-    name: "Urban Ascent",
-    city: "Gurugram",
-    type: "Residential / 3&4 BHK",
-    image: "/images/developments/Urban-Ascent.webp",
-    href: "/properties/urban-ascent"
-  },
-  {
-    slug: "serenity-hills",
-    name: "Serenity Hills",
-    city: "Gurugram",
-    type: "Residential / 3&4 BHK",
-    image: "/images/developments/Serenity-hills.webp",
-    href: "/properties/serenity-hills"
-  },
-  {
-    slug: "elite-oasis",
-    name: "Elite Oasis",
-    city: "Lucknow",
-    type: "Residential / 3&4 BHK",
-    image: "/images/developments/elite-oasis.webp",
-    href: "/properties/elite-oasis"
-  },
-  {
-    slug: "amaris",
-    name: "Amaris",
-    city: "Gurugram",
-    type: "Residential / 2,3&4 BHK",
-    image: "/images/developments/Amaris.webp",
-    href: "/properties/amaris"
-  },
-  {
-    slug: "urban-oasis",
-    name: "Urban Oasis",
-    city: "Gurugram",
-    type: "Residential / 3&4 BHK",
-    image: "/images/developments/urban-oasis.webp",
-    href: "/properties/urban-oasis"
-  }
-],
-},
     communitiesIntro: {
-    kicker: "Emaar Residential",
+    kicker: "Residential Communities",
     title: "A World Designed Around Living",
     lede: "Thoughtfully planned and shaped by their surroundings, Emaar communities bring together architecture, open spaces and meaningful everyday experiences.",
     cue: "Scroll to explore",
@@ -310,10 +285,79 @@ export const home = {
 
     propertiesIntro: {
     kicker: "Emaar Business",
-    title: "More to Experience. More to Discover.",
+    title: "More than A Destination",
     lede: "From distinctive residences to commercial destinations, Emaar brings together places designed for living, working and connecting.",
     cue: "Scroll to explore",
     nextId: "destinations",
+  },
+
+    business: {
+    id: "destinations",
+    allLabel: "View all commercial projects",
+    allHref: "/projects/commercial/ongoing",
+    discoverLabel: "Discover More",
+
+    items: [
+      {
+        slug: "digital-greens",
+        eyebrow: "Emaar Business",
+        name: "Digital Greens",
+        blurb:
+          "Explore Digital Greens, an office development in Emaar India’s commercial portfolio. Connect with our team to learn more about the project.",
+        href: "/properties/digital-greens",
+
+        images: [
+          {
+            src: "/images/business/digital-greens/01.webp",
+            alt: "Digital Greens office building",
+          },
+          {
+            src: "/images/business/digital-greens/02.webp",
+            alt: "Digital Greens commercial development",
+          },
+          {
+            src: "/images/business/digital-greens/03.webp",
+            alt: "Digital Greens project view",
+          },
+        ],
+
+        video: {
+          src: "/videos/digital-greens.mp4",
+          poster: "/images/business/digital-greens/01.webp",
+          label: "Digital Greens project film",
+        },
+      },
+
+      {
+        slug: "capital-tower",
+        eyebrow: "Emaar Business",
+        name: "Capital Tower",
+        blurb:
+          "Discover Capital Tower and get in touch with the Emaar India team for commercial space enquiries.",
+        href: "/properties/capital-tower",
+
+        images: [
+          {
+            src: "/images/business/capital-tower/01.webp",
+            alt: "Capital Tower office building",
+          },
+          {
+            src: "/images/business/capital-tower/02.webp",
+            alt: "Capital Tower commercial development",
+          },
+          {
+            src: "/images/business/capital-tower/03.webp",
+            alt: "Capital Tower project view",
+          },
+        ],
+
+        video: {
+          src: "/videos/capital-tower.mp4",
+          poster: "/images/business/capital-tower/01.webp",
+          label: "Capital Tower project film",
+        },
+      },
+    ],
   },
 
     showcase: {
