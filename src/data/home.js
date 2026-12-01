@@ -100,6 +100,7 @@ export const home = {
         config: "3 & 4 BHK",
         priceFrom: "XXXX",
         image: "/images/developments/Urban-Ascent.webp",
+        mobileImage: "/images/developments/Urban-Ascent-mobile.webp",
         href: "/properties/urban-ascent",
       },
       {
@@ -108,7 +109,8 @@ export const home = {
         city: "Gurugram",
         type: "Commercial",
         priceFrom: "XXXX",
-        image: "/images/developments/Business-square.webp",
+        image: "/images/developments/Business-square.jpg",
+        mobileImage: "/images/developments/Business-square-mob.jpg",
         href: "/properties/emaar-business-square",
       },
       {
@@ -118,6 +120,7 @@ export const home = {
         type: "Commercial",
         priceFrom: "XXXX",
         image: "/images/developments/Business-centre.webp",
+        mobileImage: "/images/developments/Business-centre.webp",
         href: "/properties/india-business-centre",
       },
     ],
@@ -308,15 +311,15 @@ export const home = {
 
         images: [
           {
-            src: "/images/business/digital-greens/01.webp",
+            src: "/images/business/digital-greens/Digital-Greens1.webp",
             alt: "Digital Greens office building",
           },
           {
-            src: "/images/business/digital-greens/02.webp",
+            src: "/images/business/digital-greens/Digital-Greens2.webp",
             alt: "Digital Greens commercial development",
           },
           {
-            src: "/images/business/digital-greens/03.webp",
+            src: "/images/business/digital-greens/Digital-Greens3.webp",
             alt: "Digital Greens project view",
           },
         ],
@@ -338,15 +341,15 @@ export const home = {
 
         images: [
           {
-            src: "/images/business/capital-tower/01.webp",
+            src: "/images/business/capital-tower/Capital1.webp",
             alt: "Capital Tower office building",
           },
           {
-            src: "/images/business/capital-tower/02.webp",
+            src: "/images/business/capital-tower/Capital2.webp",
             alt: "Capital Tower commercial development",
           },
           {
-            src: "/images/business/capital-tower/03.webp",
+            src: "/images/business/capital-tower/Capital3.webp",
             alt: "Capital Tower project view",
           },
         ],
